@@ -1,0 +1,704 @@
+{
+  "database_name": "KING OF MOTOGP Rider Database",
+  "database_version": "0.3.0-alpha",
+  "season": 2027,
+  "class": "Moto3",
+  "roster_status": "provisional_partial",
+  "source_note": "Roster entries reflect the MotoGP.com 2027 Moto3 grid announcement article dated 19 October 2026. The article lists 21 named riders and visibly leaves three team seats blank. Do not treat this as a complete final grid.",
+  "rating_policy": "REAL: ratings must be evidence-based. Keep null until supported by race results, qualifying, consistency, overtaking, wet performance and experience data. Rookie ratings may use junior-series evidence, clearly labeled.",
+  "rating_scale": {
+    "min": 1,
+    "max": 100
+  },
+  "teams": [
+    {
+      "name": "CODE Motorsports",
+      "riders": [
+        "Giuglio Pugliese"
+      ],
+      "announced_seat_count": 1,
+      "known_unfilled_seats": 1
+    },
+    {
+      "name": "AEON Credit - MT Helmets - MSI",
+      "riders": [
+        "Hakim Danish",
+        "Valentin Perrone"
+      ],
+      "announced_seat_count": 2,
+      "known_unfilled_seats": 0
+    },
+    {
+      "name": "Leopard Racing",
+      "riders": [
+        "Leonardo Zanni",
+        "David Gonzalez"
+      ],
+      "announced_seat_count": 2,
+      "known_unfilled_seats": 0
+    },
+    {
+      "name": "LEVELUP - MTA",
+      "riders": [
+        "Beñat Fernandez",
+        "Leo Rammerstorfer"
+      ],
+      "announced_seat_count": 2,
+      "known_unfilled_seats": 0
+    },
+    {
+      "name": "Liqui Moly Dynavolt Intact GP",
+      "riders": [
+        "Jesus Rios",
+        "Fernando Bujosa"
+      ],
+      "announced_seat_count": 2,
+      "known_unfilled_seats": 0
+    },
+    {
+      "name": "Red Bull KTM Ajo",
+      "riders": [
+        "Brian Uriarte",
+        "Rico Salmela"
+      ],
+      "announced_seat_count": 2,
+      "known_unfilled_seats": 0
+    },
+    {
+      "name": "Red Bull KTM Tech3",
+      "riders": [
+        "Adrian Fernandez",
+        "Kristian Daniel Jr"
+      ],
+      "announced_seat_count": 2,
+      "known_unfilled_seats": 0
+    },
+    {
+      "name": "Rivacold Snipers Team",
+      "riders": [
+        "David Da Costa",
+        "Guillem Planques"
+      ],
+      "announced_seat_count": 2,
+      "known_unfilled_seats": 0
+    },
+    {
+      "name": "CFMOTO Aspar Team",
+      "riders": [
+        "Carlos Cano",
+        "Marco Morelli"
+      ],
+      "announced_seat_count": 2,
+      "known_unfilled_seats": 0
+    },
+    {
+      "name": "SIC58 Squadra Corse",
+      "riders": [
+        "Ruche Moodley"
+      ],
+      "announced_seat_count": 1,
+      "known_unfilled_seats": 1
+    },
+    {
+      "name": "CIP Green Power",
+      "riders": [
+        "Enzo Bellon"
+      ],
+      "announced_seat_count": 1,
+      "known_unfilled_seats": 1
+    }
+  ],
+  "riders": [
+    {
+      "id": "M3_2027_001",
+      "name": "Giuglio Pugliese",
+      "team": "CODE Motorsports",
+      "season": 2027,
+      "class": "Moto3",
+      "entry_status": "confirmed",
+      "rider_category": "to_be_classified",
+      "nationality": null,
+      "date_of_birth": null,
+      "race_number": null,
+      "grand_prix_experience": null,
+      "previous_season_stats": null,
+      "ratings": {
+        "speed": null,
+        "cornering": null,
+        "braking": null,
+        "consistency": null,
+        "overtaking": null,
+        "wet_performance": null,
+        "race_intelligence": null
+      },
+      "potential": null,
+      "mentality": {
+        "aggression": null,
+        "composure": null
+      },
+      "rating_source": null,
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "M3_2027_002",
+      "name": "Hakim Danish",
+      "team": "AEON Credit - MT Helmets - MSI",
+      "season": 2027,
+      "class": "Moto3",
+      "entry_status": "confirmed",
+      "rider_category": "to_be_classified",
+      "nationality": null,
+      "date_of_birth": null,
+      "race_number": null,
+      "grand_prix_experience": null,
+      "previous_season_stats": null,
+      "ratings": {
+        "speed": null,
+        "cornering": null,
+        "braking": null,
+        "consistency": null,
+        "overtaking": null,
+        "wet_performance": null,
+        "race_intelligence": null
+      },
+      "potential": null,
+      "mentality": {
+        "aggression": null,
+        "composure": null
+      },
+      "rating_source": null,
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "M3_2027_003",
+      "name": "Valentin Perrone",
+      "team": "AEON Credit - MT Helmets - MSI",
+      "season": 2027,
+      "class": "Moto3",
+      "entry_status": "confirmed",
+      "rider_category": "to_be_classified",
+      "nationality": null,
+      "date_of_birth": null,
+      "race_number": null,
+      "grand_prix_experience": null,
+      "previous_season_stats": null,
+      "ratings": {
+        "speed": null,
+        "cornering": null,
+        "braking": null,
+        "consistency": null,
+        "overtaking": null,
+        "wet_performance": null,
+        "race_intelligence": null
+      },
+      "potential": null,
+      "mentality": {
+        "aggression": null,
+        "composure": null
+      },
+      "rating_source": null,
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "M3_2027_004",
+      "name": "Leonardo Zanni",
+      "team": "Leopard Racing",
+      "season": 2027,
+      "class": "Moto3",
+      "entry_status": "confirmed",
+      "rider_category": "to_be_classified",
+      "nationality": null,
+      "date_of_birth": null,
+      "race_number": null,
+      "grand_prix_experience": null,
+      "previous_season_stats": null,
+      "ratings": {
+        "speed": null,
+        "cornering": null,
+        "braking": null,
+        "consistency": null,
+        "overtaking": null,
+        "wet_performance": null,
+        "race_intelligence": null
+      },
+      "potential": null,
+      "mentality": {
+        "aggression": null,
+        "composure": null
+      },
+      "rating_source": null,
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "M3_2027_005",
+      "name": "David Gonzalez",
+      "team": "Leopard Racing",
+      "season": 2027,
+      "class": "Moto3",
+      "entry_status": "confirmed",
+      "rider_category": "to_be_classified",
+      "nationality": null,
+      "date_of_birth": null,
+      "race_number": null,
+      "grand_prix_experience": null,
+      "previous_season_stats": null,
+      "ratings": {
+        "speed": null,
+        "cornering": null,
+        "braking": null,
+        "consistency": null,
+        "overtaking": null,
+        "wet_performance": null,
+        "race_intelligence": null
+      },
+      "potential": null,
+      "mentality": {
+        "aggression": null,
+        "composure": null
+      },
+      "rating_source": null,
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "M3_2027_006",
+      "name": "Beñat Fernandez",
+      "team": "LEVELUP - MTA",
+      "season": 2027,
+      "class": "Moto3",
+      "entry_status": "confirmed",
+      "rider_category": "to_be_classified",
+      "nationality": null,
+      "date_of_birth": null,
+      "race_number": null,
+      "grand_prix_experience": null,
+      "previous_season_stats": null,
+      "ratings": {
+        "speed": null,
+        "cornering": null,
+        "braking": null,
+        "consistency": null,
+        "overtaking": null,
+        "wet_performance": null,
+        "race_intelligence": null
+      },
+      "potential": null,
+      "mentality": {
+        "aggression": null,
+        "composure": null
+      },
+      "rating_source": null,
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "M3_2027_007",
+      "name": "Leo Rammerstorfer",
+      "team": "LEVELUP - MTA",
+      "season": 2027,
+      "class": "Moto3",
+      "entry_status": "confirmed",
+      "rider_category": "to_be_classified",
+      "nationality": null,
+      "date_of_birth": null,
+      "race_number": null,
+      "grand_prix_experience": null,
+      "previous_season_stats": null,
+      "ratings": {
+        "speed": null,
+        "cornering": null,
+        "braking": null,
+        "consistency": null,
+        "overtaking": null,
+        "wet_performance": null,
+        "race_intelligence": null
+      },
+      "potential": null,
+      "mentality": {
+        "aggression": null,
+        "composure": null
+      },
+      "rating_source": null,
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "M3_2027_008",
+      "name": "Jesus Rios",
+      "team": "Liqui Moly Dynavolt Intact GP",
+      "season": 2027,
+      "class": "Moto3",
+      "entry_status": "confirmed",
+      "rider_category": "to_be_classified",
+      "nationality": null,
+      "date_of_birth": null,
+      "race_number": null,
+      "grand_prix_experience": null,
+      "previous_season_stats": null,
+      "ratings": {
+        "speed": null,
+        "cornering": null,
+        "braking": null,
+        "consistency": null,
+        "overtaking": null,
+        "wet_performance": null,
+        "race_intelligence": null
+      },
+      "potential": null,
+      "mentality": {
+        "aggression": null,
+        "composure": null
+      },
+      "rating_source": null,
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "M3_2027_009",
+      "name": "Fernando Bujosa",
+      "team": "Liqui Moly Dynavolt Intact GP",
+      "season": 2027,
+      "class": "Moto3",
+      "entry_status": "confirmed",
+      "rider_category": "to_be_classified",
+      "nationality": null,
+      "date_of_birth": null,
+      "race_number": null,
+      "grand_prix_experience": null,
+      "previous_season_stats": null,
+      "ratings": {
+        "speed": null,
+        "cornering": null,
+        "braking": null,
+        "consistency": null,
+        "overtaking": null,
+        "wet_performance": null,
+        "race_intelligence": null
+      },
+      "potential": null,
+      "mentality": {
+        "aggression": null,
+        "composure": null
+      },
+      "rating_source": null,
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "M3_2027_010",
+      "name": "Brian Uriarte",
+      "team": "Red Bull KTM Ajo",
+      "season": 2027,
+      "class": "Moto3",
+      "entry_status": "confirmed",
+      "rider_category": "to_be_classified",
+      "nationality": null,
+      "date_of_birth": null,
+      "race_number": null,
+      "grand_prix_experience": null,
+      "previous_season_stats": null,
+      "ratings": {
+        "speed": null,
+        "cornering": null,
+        "braking": null,
+        "consistency": null,
+        "overtaking": null,
+        "wet_performance": null,
+        "race_intelligence": null
+      },
+      "potential": null,
+      "mentality": {
+        "aggression": null,
+        "composure": null
+      },
+      "rating_source": null,
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "M3_2027_011",
+      "name": "Rico Salmela",
+      "team": "Red Bull KTM Ajo",
+      "season": 2027,
+      "class": "Moto3",
+      "entry_status": "confirmed",
+      "rider_category": "to_be_classified",
+      "nationality": null,
+      "date_of_birth": null,
+      "race_number": null,
+      "grand_prix_experience": null,
+      "previous_season_stats": null,
+      "ratings": {
+        "speed": null,
+        "cornering": null,
+        "braking": null,
+        "consistency": null,
+        "overtaking": null,
+        "wet_performance": null,
+        "race_intelligence": null
+      },
+      "potential": null,
+      "mentality": {
+        "aggression": null,
+        "composure": null
+      },
+      "rating_source": null,
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "M3_2027_012",
+      "name": "Adrian Fernandez",
+      "team": "Red Bull KTM Tech3",
+      "season": 2027,
+      "class": "Moto3",
+      "entry_status": "confirmed",
+      "rider_category": "to_be_classified",
+      "nationality": null,
+      "date_of_birth": null,
+      "race_number": null,
+      "grand_prix_experience": null,
+      "previous_season_stats": null,
+      "ratings": {
+        "speed": null,
+        "cornering": null,
+        "braking": null,
+        "consistency": null,
+        "overtaking": null,
+        "wet_performance": null,
+        "race_intelligence": null
+      },
+      "potential": null,
+      "mentality": {
+        "aggression": null,
+        "composure": null
+      },
+      "rating_source": null,
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "M3_2027_013",
+      "name": "Kristian Daniel Jr",
+      "team": "Red Bull KTM Tech3",
+      "season": 2027,
+      "class": "Moto3",
+      "entry_status": "confirmed",
+      "rider_category": "to_be_classified",
+      "nationality": null,
+      "date_of_birth": null,
+      "race_number": null,
+      "grand_prix_experience": null,
+      "previous_season_stats": null,
+      "ratings": {
+        "speed": null,
+        "cornering": null,
+        "braking": null,
+        "consistency": null,
+        "overtaking": null,
+        "wet_performance": null,
+        "race_intelligence": null
+      },
+      "potential": null,
+      "mentality": {
+        "aggression": null,
+        "composure": null
+      },
+      "rating_source": null,
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "M3_2027_014",
+      "name": "David Da Costa",
+      "team": "Rivacold Snipers Team",
+      "season": 2027,
+      "class": "Moto3",
+      "entry_status": "confirmed",
+      "rider_category": "to_be_classified",
+      "nationality": null,
+      "date_of_birth": null,
+      "race_number": null,
+      "grand_prix_experience": null,
+      "previous_season_stats": null,
+      "ratings": {
+        "speed": null,
+        "cornering": null,
+        "braking": null,
+        "consistency": null,
+        "overtaking": null,
+        "wet_performance": null,
+        "race_intelligence": null
+      },
+      "potential": null,
+      "mentality": {
+        "aggression": null,
+        "composure": null
+      },
+      "rating_source": null,
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "M3_2027_015",
+      "name": "Guillem Planques",
+      "team": "Rivacold Snipers Team",
+      "season": 2027,
+      "class": "Moto3",
+      "entry_status": "confirmed",
+      "rider_category": "to_be_classified",
+      "nationality": null,
+      "date_of_birth": null,
+      "race_number": null,
+      "grand_prix_experience": null,
+      "previous_season_stats": null,
+      "ratings": {
+        "speed": null,
+        "cornering": null,
+        "braking": null,
+        "consistency": null,
+        "overtaking": null,
+        "wet_performance": null,
+        "race_intelligence": null
+      },
+      "potential": null,
+      "mentality": {
+        "aggression": null,
+        "composure": null
+      },
+      "rating_source": null,
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "M3_2027_016",
+      "name": "Carlos Cano",
+      "team": "CFMOTO Aspar Team",
+      "season": 2027,
+      "class": "Moto3",
+      "entry_status": "confirmed",
+      "rider_category": "to_be_classified",
+      "nationality": null,
+      "date_of_birth": null,
+      "race_number": null,
+      "grand_prix_experience": null,
+      "previous_season_stats": null,
+      "ratings": {
+        "speed": null,
+        "cornering": null,
+        "braking": null,
+        "consistency": null,
+        "overtaking": null,
+        "wet_performance": null,
+        "race_intelligence": null
+      },
+      "potential": null,
+      "mentality": {
+        "aggression": null,
+        "composure": null
+      },
+      "rating_source": null,
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "M3_2027_017",
+      "name": "Marco Morelli",
+      "team": "CFMOTO Aspar Team",
+      "season": 2027,
+      "class": "Moto3",
+      "entry_status": "confirmed",
+      "rider_category": "to_be_classified",
+      "nationality": null,
+      "date_of_birth": null,
+      "race_number": null,
+      "grand_prix_experience": null,
+      "previous_season_stats": null,
+      "ratings": {
+        "speed": null,
+        "cornering": null,
+        "braking": null,
+        "consistency": null,
+        "overtaking": null,
+        "wet_performance": null,
+        "race_intelligence": null
+      },
+      "potential": null,
+      "mentality": {
+        "aggression": null,
+        "composure": null
+      },
+      "rating_source": null,
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "M3_2027_018",
+      "name": "Ruche Moodley",
+      "team": "SIC58 Squadra Corse",
+      "season": 2027,
+      "class": "Moto3",
+      "entry_status": "confirmed",
+      "rider_category": "to_be_classified",
+      "nationality": null,
+      "date_of_birth": null,
+      "race_number": null,
+      "grand_prix_experience": null,
+      "previous_season_stats": null,
+      "ratings": {
+        "speed": null,
+        "cornering": null,
+        "braking": null,
+        "consistency": null,
+        "overtaking": null,
+        "wet_performance": null,
+        "race_intelligence": null
+      },
+      "potential": null,
+      "mentality": {
+        "aggression": null,
+        "composure": null
+      },
+      "rating_source": null,
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "M3_2027_019",
+      "name": "Enzo Bellon",
+      "team": "CIP Green Power",
+      "season": 2027,
+      "class": "Moto3",
+      "entry_status": "confirmed",
+      "rider_category": "to_be_classified",
+      "nationality": null,
+      "date_of_birth": null,
+      "race_number": null,
+      "grand_prix_experience": null,
+      "previous_season_stats": null,
+      "ratings": {
+        "speed": null,
+        "cornering": null,
+        "braking": null,
+        "consistency": null,
+        "overtaking": null,
+        "wet_performance": null,
+        "race_intelligence": null
+      },
+      "potential": null,
+      "mentality": {
+        "aggression": null,
+        "composure": null
+      },
+      "rating_source": null,
+      "last_verified": "2026-12-22"
+    }
+  ],
+  "unfilled_or_unannounced_seats": [
+    {
+      "team": "CODE Motorsports",
+      "seat_status": "unannounced"
+    },
+    {
+      "team": "SIC58 Squadra Corse",
+      "seat_status": "unannounced"
+    },
+    {
+      "team": "CIP Green Power",
+      "seat_status": "unannounced"
+    }
+  ],
+  "next_tasks": [
+    "verify complete official 2027 entry list",
+    "add rider nationality/date of birth/race number",
+    "classify rookie vs experienced",
+    "collect 2026 and junior-series statistics",
+    "calculate evidence-based ratings"
+  ]
+}
