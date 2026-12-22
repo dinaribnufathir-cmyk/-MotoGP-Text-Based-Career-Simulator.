@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#090c12">
+  <title>KING OF MOTOGP — Career Simulator</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark">K<span>•</span>M</div>
+        <div><div class="brand-title">KING OF <b>MOTOGP</b></div><small>TEXT-BASED CAREER SIMULATOR</small></div>
+      </div>
+      <div class="season"><span id="seasonLabel">SEASON 2027</span><b id="phaseLabel">PRE-SEASON</b></div>
+    </header>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <button class="nav-btn active" data-page="home">⌂ <span>HOME</span></button>
+      <button class="nav-btn" data-page="career">♟ <span>CAREER</span></button>
+      <button class="nav-btn" data-page="team">◈ <span>TEAM</span></button>
+      <button class="nav-btn" data-page="race">▤ <span>RACE</span></button>
+      <button class="nav-btn" data-page="standings">▥ <span>STANDINGS</span></button>
+      <button class="nav-btn" data-page="settings">⚙ <span>SETTINGS</span></button>
+    </nav>
+
+    <main>
+      <section class="page active" id="page-home">
+        <div class="hero-grid">
+          <article class="panel rider-panel">
+            <div class="rider-art">
+              <div class="flag">🇮🇩</div>
+              <div class="rider-number">20</div>
+              <div class="rider-silhouette">KG</div>
+              <div class="art-caption">APEX RACING<br>JUNIOR</div>
+            </div>
+            <div class="rider-info">
+              <div class="eyebrow">RIDER PROFILE</div>
+              <h1 id="riderName">Ciko Garcia</h1>
+              <p class="country">🇮🇩 Indonesia</p>
+              <div class="big-number">#20</div>
+              <div class="stats-list">
+                <div><span>Age</span><b>18 years</b></div>
+                <div><span>Riding style</span><b>Technical</b></div>
+                <div><span>Class</span><b>Moto3</b></div>
+                <div><span>Points</span><b id="homePoints">0</b></div>
+                <div><span>Wins</span><b id="homeWins">0</b></div>
+                <div><span>Podiums</span><b id="homePodiums">0</b></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="panel team-panel">
+            <div class="eyebrow">CURRENT TEAM</div>
+            <div class="team-visual">
+              <div class="team-logo">APEX<small>RACING JUNIOR</small></div>
+              <div class="bike-shape"><span>20</span></div>
+            </div>
+            <h2>APEX RACING JUNIOR</h2>
+            <span class="class-pill">MOTO3</span>
+            <div class="team-meta"><span>Team manager</span><b>M. Santoso</b></div>
+            <div class="team-meta"><span>Technical director</span><b>A. Weber</b></div>
+          </article>
+
+          <article class="panel goal-panel">
+            <div class="eyebrow">SEASON GOAL</div>
+            <div class="trophy">🏆</div>
+            <h2>Finish in the <em>Top 10</em></h2>
+            <p>of the Moto3 Championship</p>
+            <blockquote>“Show your talent, Ciko! This is your year.”</blockquote>
+            <small>— TEAM MANAGER —</small>
+          </article>
+        </div>
+
+        <div class="lower-grid">
+          <article class="panel rivals-panel">
+            <div class="section-heading">MAIN RIVALS <span>(MOTO3 2027)</span></div>
+            <div class="rival-list" id="rivalList"></div>
+          </article>
+          <article class="panel news-panel">
+            <div class="section-heading">LATEST NEWS</div>
+            <div class="news-content">
+              <div class="circuit-art"><span>LOSail</span><b>QATAR</b></div>
+              <div><h2>Moto3 2027 Season is Ready to Begin!</h2><p>The new season is approaching. A new challenge awaits Ciko Garcia and Apex Racing Junior.</p><small>JAN 1, 2027</small></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="page" id="page-career">
+        <div class="page-title"><div class="eyebrow">YOUR JOURNEY</div><h1>CAREER OVERVIEW</h1><p>Bangun reputasi, kembangkan kemampuan, dan raih kontrak yang lebih baik.</p></div>
+        <div class="metric-grid">
+          <div class="panel metric"><span>REPUTATION</span><strong id="reputation">35</strong><small>Rookie prospect</small></div>
+          <div class="panel metric"><span>RIDER RATING</span><strong>68<span>/100</span></strong><small>Technical specialist</small></div>
+          <div class="panel metric"><span>CONTRACT</span><strong>1 <span>YEAR</span></strong><small>Apex Racing Junior</small></div>
+        </div>
+        <article class="panel content-panel"><div class="section-heading">RIDER DEVELOPMENT</div><p>Performa pembalap akan berkembang berdasarkan hasil balapan, latihan, konsistensi, dan keputusan karier.</p><div class="development-row"><span>Racecraft</span><div class="bar"><i style="width:69%"></i></div><b>69</b></div><div class="development-row"><span>Consistency</span><div class="bar"><i style="width:72%"></i></div><b>72</b></div><div class="development-row"><span>Qualifying</span><div class="bar"><i style="width:65%"></i></div><b>65</b></div></article>
+      </section>
+
+      <section class="page" id="page-team">
+        <div class="page-title"><div class="eyebrow">MACHINE & MANAGEMENT</div><h1>TEAM GARAGE</h1><p>Kenali karakter motor dan kekuatan timmu.</p></div>
+        <div class="team-detail-grid">
+          <article class="panel garage-card"><div class="garage-bike">APEX <b>20</b></div><h2>Apex Racing Junior</h2><span class="class-pill">MOTO3</span><p>Motor seimbang dengan fokus stabilitas dan pengereman.</p></article>
+          <article class="panel content-panel"><div class="section-heading">MOTORCYCLE PERFORMANCE</div><div class="development-row"><span>Top speed</span><div class="bar"><i style="width:72%"></i></div><b>72</b></div><div class="development-row"><span>Acceleration</span><div class="bar"><i style="width:76%"></i></div><b>76</b></div><div class="development-row"><span>Cornering</span><div class="bar"><i style="width:81%"></i></div><b>81</b></div><div class="development-row"><span>Braking</span><div class="bar"><i style="width:78%"></i></div><b>78</b></div><p class="muted">Statistik awal prototipe. Nilai dan karakter motor akan diseimbangkan dalam sistem pengembangan berikutnya.</p></article>
+        </div>
+      </section>
+
+      <section class="page" id="page-race">
+        <div class="page-title"><div class="eyebrow">GRAND PRIX WEEKEND</div><h1>RACE CONTROL</h1><p>Balapan berjalan sebagai simulasi. Kamu mengelola karier dan menyaksikan jalannya race melalui live timing.</p></div>
+        <div class="race-layout">
+          <article class="panel race-card"><div class="eyebrow">NEXT ROUND</div><div class="circuit-large">LOS<span>AIL</span></div><h2>Qatar Grand Prix</h2><p>Lusail International Circuit · 18 laps</p><div class="race-facts"><span>TRACK LENGTH <b>5.38 KM</b></span><span>WEATHER <b>DRY</b></span></div><button class="primary-btn" id="startRace">▶ START RACE SIMULATION</button><p class="muted tiny">Prototype simulation · hasil dibuat secara simulatif, bukan data balapan nyata.</p></article>
+          <article class="panel live-panel"><div class="section-heading">LIVE TIMING</div><div id="raceStatus" class="race-status">Belum ada balapan berlangsung.</div><div id="liveTiming" class="timing-list"><div class="empty-state">Tekan START RACE SIMULATION untuk memulai.</div></div><div id="raceLog" class="race-log"></div></article>
+        </div>
+      </section>
+
+      <section class="page" id="page-standings">
+        <div class="page-title"><div class="eyebrow">CHAMPIONSHIP</div><h1>WORLD STANDINGS</h1><p>Klasemen sementara Moto3 2027.</p></div>
+        <article class="panel content-panel"><div class="section-heading">RIDER CHAMPIONSHIP</div><div class="table-wrap"><table><thead><tr><th>POS</th><th>RIDER</th><th>TEAM</th><th>POINTS</th></tr></thead><tbody id="standingsBody"></tbody></table></div></article>
+      </section>
+
+      <section class="page" id="page-settings">
+        <div class="page-title"><div class="eyebrow">PREFERENCES</div><h1>SETTINGS</h1><p>Pengaturan prototipe dan data karier.</p></div>
+        <article class="panel content-panel settings-card"><div class="setting-row"><div><b>Career save</b><small>Simpan progres di browser perangkat ini.</small></div><button class="secondary-btn" id="saveGame">SAVE GAME</button></div><div class="setting-row"><div><b>Reset prototype</b><small>Kembalikan statistik awal prototipe.</small></div><button class="danger-btn" id="resetGame">RESET</button></div><p class="muted tiny" id="saveMessage">Save lokal prototipe belum dibuat.</p></article>
+      </section>
+    </main>
+
+    <footer class="bottom-nav">
+      <button class="bottom-btn active" data-page="home">⌂<span>HOME</span></button>
+      <button class="bottom-btn" data-page="career">▥<span>CAREER</span></button>
+      <button class="bottom-btn" data-page="team">◈<span>DEVELOPMENT</span></button>
+      <button class="bottom-btn" data-page="race">▤<span>RACE</span></button>
+      <button class="bottom-btn" data-page="standings">🏆<span>STANDINGS</span></button>
+      <button class="bottom-btn" data-page="settings">▣<span>SAVE</span></button>
+    </footer>
+  </div>
+  <script src="app.js"></script>
+  <script>if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) { window.addEventListener("load", () => navigator.serviceWorker.register("./sw.js").catch(() => {})); }</script>
+</body>
+</html>
