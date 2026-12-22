@@ -266,6 +266,24 @@ document.addEventListener("DOMContentLoaded", () => {
     $("resetGame").addEventListener("click", resetGame);
   }
 
-  renderStats();
+    renderStats();
   loadDatabase();
+
+  // Navigasi antar halaman
+  document.querySelectorAll(".bottom-btn[data-page]").forEach(button => {
+    button.addEventListener("click", () => {
+      const page = button.dataset.page;
+
+      document.querySelectorAll(".page").forEach(section => {
+        section.classList.toggle(
+          "active",
+          section.id === `page-${page}`
+        );
+      });
+
+      document.querySelectorAll(".bottom-btn").forEach(navButton => {
+        navButton.classList.toggle("active", navButton === button);
+      });
+    });
+  });
 });
